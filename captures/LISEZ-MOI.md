@@ -1,0 +1,1 @@
+Les quatre PNG de ce dossier sont des rendus de maquettes SVG pour illustrer les écrans attendus. Ce ne sont pas des captures prises dans un navigateur sur une instance en cours d'exécution. Après lancement local, remplacer ces fichiers par des captures réelles, dont une vue mobile, si cela est exigé pour l'évaluation.

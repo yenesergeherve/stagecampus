@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Offre de Stage, trouvez votre prochain stage.">
+  <title>{{ title or 'Offre de Stage' }} · Offre de Stage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css"><script defer src="/static/app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="container nav-wrap">
+  <a class="brand" href="/"><span class="brand-mark">O</span><span>Offre de Stage</span></a>
+  <nav aria-label="Navigation principale"><a href="/">Explorer</a>{% if user %}<a href="/mes-candidatures">Mes candidatures</a><a class="nav-cta" href="/offres/nouvelle">+ Publier une offre</a><span class="user-chip">{{ user.nom }}</span><form method="post" action="/deconnexion"><button class="nav-link" type="submit">Déconnexion</button></form>{% else %}<a href="/connexion">Connexion</a><a class="nav-cta" href="/inscription">Créer un compte</a>{% endif %}</nav>
+</div></header>
+<main>{% block content %}{% endblock %}</main>
+<footer><div class="container footer-inner"><a class="brand footer-brand" href="/"><span class="brand-mark">O</span><span>Offre de Stage</span></a><p>Le prochain chapitre de votre parcours commence ici.</p><span>© 2026 Offre de Stage · Projet Conception Web 1</span></div></footer>
+</body></html>
